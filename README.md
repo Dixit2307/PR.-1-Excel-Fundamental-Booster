@@ -11,8 +11,7 @@ A hands-on Microsoft Excel practice project focused on **data handling, logical 
 ![Learning Project](https://img.shields.io/badge/Project-Learning%20%26%20Practice-8A2BE2?style=for-the-badge)
 
 </div>
-
----
+Explanation Video : https://drive.google.com/file/d/184UQWsjE4JxkqJ71z-FalgEI_-TVS--e/view?usp=sharing
 
 ## ✨ About the Project
 
